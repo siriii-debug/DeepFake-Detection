@@ -1,0 +1,17 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+deepfake-detection-app/examples/
+*.mp4
+*.avi
+*.mov
+dataset/
+data/
+.env
+.vscode/
+
+# Gradio flagged data
+deepfake-detection-app/.gradio/flagged/
+
+deepfake-detection-app/deepfake_detection_model.h5
